@@ -40,22 +40,55 @@
     --font-title: "Baloo 2", sans-serif;
     --font-body: "Open Sans", sans-serif;
 
-    --logo: 400 2.5rem/auto;
-    --heading-md: 700 1.75rem/auto;
-    --heading-sm: 700 1.125rem/auto;
+    --logo: 400 2.5rem var(--font-logo);
+    --heading-md: 700 1.75rem var(--font-title);
+    --heading-sm: 700 1.125rem var(--font-title);
 
-    --body-md: 400 1rem/auto;
-    --body-md-sb: 600 1rem/auto;
+    --body-md: 400 1rem var(--font-body);
+    --body-md-sb: 600 1rem var(--font-body);
 
-    --body-sm: 400 0.875rem/auto;
-    --body-sm-sb: 600 0.875rem/auto;
+    --body-sm: 400 0.875rem var(--font-body);
+    --body-sm-sb: 600 0.875rem var(--font-body);
 
-    --body-xs: 400 0.75rem/auto;
-    --body-xs-sb: 600 0.75rem/auto;
+    --body-xs: 400 0.75rem var(--font-body);
+    --body-xs-sb: 600 0.75rem var(--font-body);
+
+    /******** Space ********/
+
+    --page-spacing: 1.25rem;
 
 }
 
 body {
+    overflow: hidden;
     background-color: var(--shape-background);
     color: var(--text-body);
+    font-family: var(--font-body);
+    padding: var(--page-spacing);
+}
+
+h1 {
+    font: var(--logo);
+    color: var(--pink);
+}
+
+h2 {
+    font: var(--heading-md);
+}
+
+img {
+    width: 100%;
+    height: auto;    
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-1 {
+    flex: 1;
+}
+
+.flex-2 {
+    flex: 2;
 }

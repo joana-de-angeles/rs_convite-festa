@@ -1,0 +1,43 @@
+input, textarea, select {
+    appearance: none;
+    background-color: transparent;
+    width: 100%;
+    border-radius: .5rem;
+    border: 2px solid var(--input-stroke);
+    padding: .812rem 1rem;
+
+    font: var(--body-md);
+}
+
+label {
+    font: var(--body-sm);
+    color: var( --text-body);
+
+    display: block;
+    margin-bottom: .75rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+   border-color: var(--brand-light);
+    outline: none;
+}
+
+input::placeholder {
+    color: var(--input-placeholder);
+    
+    opacity: 1;
+}
+
+input[type="date"],
+input[type="datetime-local"] {
+    color: var(--input-placeholder);
+    text-transform: uppercase;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+    display: none;
+}
+

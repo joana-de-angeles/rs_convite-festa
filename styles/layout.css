@@ -1,0 +1,31 @@
+#app{
+    display: grid;
+    grid-template-columns: minmax(0, 400fr) minmax(0, 820fr);
+    max-width: 77.5rem;
+    overflow: hidden;
+    gap: var(--page-spacing);
+    margin-inline: auto;
+    
+}
+
+aside {
+    width: min(100%, 400px);
+    aspect-ratio: 400 / 728;
+    justify-self: center;
+    padding: 1.5rem;
+    background: url("../assets/image/bolo.svg") center / contain no-repeat;
+    border-radius: 12px;
+}
+
+aside .main-container {
+    & img {
+        width: 2.865rem;
+    }
+
+    & h3 {
+        font: var(--body-md);
+    }
+}
+
+
+
